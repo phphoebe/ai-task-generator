@@ -16,11 +16,13 @@ The app will open at http://localhost:8501
 
 ## Configuration
 
-The OpenAI API key is stored in `.env`:
+Create a `.env` file in the project root with your OpenAI API key:
 
 ```
 OPENAI_API_KEY=your_openai_api_key_here
 ```
+
+The `.env` file is gitignored and will not be committed.
 
 ## Sample Goals to Try
 
