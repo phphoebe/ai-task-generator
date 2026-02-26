@@ -26,8 +26,6 @@ The `.env` file is gitignored and will not be committed.
 
 ## Sample Goals to Try
 
-- "Learn Python programming in 3 months"
-- "Start a podcast about entrepreneurship"
-- "Build a personal website"
-- "Create a morning routine for productivity"
-- "Launch a YouTube channel"
+- "Learn Web3 fundamentals and data analytics/engineering in blockchain"
+- "Build a local AI-powered PKM system with Obsidian"
+- "Launch a cross-border e-commerce store in 6 months"

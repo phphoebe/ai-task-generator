@@ -31,7 +31,7 @@ st.write("Break any goal into a set of actionable tasks.")
 
 user_goal = st.text_area(
     "Enter your goal",
-    placeholder="e.g. Start a small online business selling handmade jewelry",
+    placeholder="e.g. Start a small online business selling custom coffee mugs",
 )
 
 if st.button("Generate Tasks"):
