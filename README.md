@@ -2,6 +2,10 @@
 
 A Streamlit web app that transforms any goal into actionable, time-bound tasks using the OpenAI Agents SDK.
 
+## Demo
+
+[Screenshot of the app in action](screenshots/demo-screenshot.png) — generating a task plan for renewing a dbt Certified Developer certificate.
+
 ## Setup
 
 This project uses [uv](https://docs.astral.sh/uv/) for package management. Dependencies are already configured in `pyproject.toml`.
