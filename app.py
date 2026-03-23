@@ -1,15 +1,13 @@
 import streamlit as st
-import os
 import asyncio
 from agents import Agent, Runner
-from dotenv import load_dotenv
+from agents.extensions.models.litellm_model import LitellmModel
 
-load_dotenv(override=True)
-OPENAI_API_KEY = os.environ["OPENAI_API_KEY"]
-
-# Define your AI agent
+# Use Ollama (local open-source model) — no API key needed
+# Requires: Ollama running (brew services start ollama) + model pulled (ollama pull llama3.2:3b)
 task_generator = Agent(
     name="Task Generator",
+    model=LitellmModel(model="ollama_chat/llama3.2:3b"),
     instructions="""You help users break down their specific goal into
 small, achievable tasks.
 For any goal, analyze it and create a structured plan with specific

@@ -1,12 +1,11 @@
 [project]
 name = "ai-task-generator"
 version = "0.1.0"
-description = "A Streamlit web app that transforms any goal into actionable, time-bound tasks using the OpenAI Agents SDK"
+description = "A Streamlit web app that transforms any goal into actionable, time-bound tasks using local open-source LLMs (Ollama) via the OpenAI Agents SDK"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "openai>=2.24.0",
-    "openai-agents>=0.10.2",
-    "python-dotenv>=1.2.1",
+    "openai-agents[litellm]>=0.10.2",
     "streamlit>=1.54.0",
 ]
