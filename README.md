@@ -4,11 +4,11 @@ A Streamlit web app that transforms any goal into actionable, time-bound tasks u
 
 ## Demo
 
-[Screenshot of the app in action](screenshots/demo-screenshot.png) — generating a task plan for renewing a dbt Certified Developer certificate.
+[Screenshot of the app in action](demo/demo-screenshot.png) — generating a task plan for renewing a dbt Certified Developer certificate.
 
 ## Prerequisites
 
-1. **Ollama** installed and running. See [OLLAMA-INSTALLATION-AND-VERIFICATION.md](../OLLAMA-INSTALLATION-AND-VERIFICATION.md) in the parent folder for setup steps.
+1. **Ollama** installed and running. See [ollama.com](https://ollama.com) for setup.
 
 2. **A model pulled** — e.g. `ollama pull llama3.2:3b`
 
@@ -38,6 +38,8 @@ model=LitellmModel(model="ollama_chat/llama3.2:3b"),  # or ollama_chat/llama3.2,
 
 ## Sample Goals to Try
 
-- "Learn Web3 fundamentals and data analytics/engineering in blockchain"
-- "Build a local AI-powered PKM system with Obsidian"
-- "Launch a cross-border e-commerce store in 6 months"
+- "Learn a new programming language in 3 months"
+- "Start contributing to open source and land a first PR"
+- "Automate a recurring workflow (scripts, CI/CD, or Zapier/n8n)"
+- "Set up a personal finance dashboard (track spending, savings, investments)"
+- "Build a morning routine that includes exercise, reading, and planning"
